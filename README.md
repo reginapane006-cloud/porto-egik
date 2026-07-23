@@ -1,0 +1,2 @@
+# porto-egik
+portofolioku
